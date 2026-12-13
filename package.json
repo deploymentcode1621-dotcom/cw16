@@ -9,15 +9,18 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "framer-motion": "^11.11.17",
+    "framer-motion": "^11.18.2",
     "lucide-react": "^0.454.0",
     "next": "15.5.26",
+    "pdfkit": "^0.21.0",
     "qrcode.react": "^4.2.0",
+    "razorpay": "^2.9.8",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@types/node": "^22.9.0",
+    "@types/pdfkit": "^0.17.7",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "autoprefixer": "^10.4.20",
